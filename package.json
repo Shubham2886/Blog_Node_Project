@@ -177,7 +177,7 @@
     "yallist": "^4.0.0"
   },
   "scripts": {
-    "start": "nodemon src/index.js"
+    "start": "node init && nodemon src/index.js"
   },
   "author": "",
   "license": "ISC"
